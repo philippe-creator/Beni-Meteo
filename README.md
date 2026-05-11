@@ -89,3 +89,12 @@ Les alertes prennent en compte :
 - UV extrême
 - Gel / froid (zones d'altitude : Azilal, Khénifra)
 - Accès aux soins limité
+
+## 👥 Équipe du projet
+
+Ce projet a été réalisé en collaboration avec :
+
+- **[ELMAZINI Ikram](https://github.com/ELMAZINI-Ikram)** - Contributeur au projet
+- **[Loubna ECH-CHOKHMANY](https://github.com/Loubna-ECH-CHOKHMANY)** - Contributeur au projet
+
+La contribution de toute l'équipe a été essentielle pour le développement de ce système de surveillance climatique pour la région Béni Mellal-Khénifra.
